@@ -56,7 +56,6 @@ python -B validate.py               # refuses to publish bad data
 git add . && git commit -m "initial build" && git push
 ```
 
-Then in the repository: **Settings → Pages → Source: GitHub Actions**.
 
 ### Automated pipelines
 
