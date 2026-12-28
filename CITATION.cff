@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Nepal Quake Watch: Static Browser-Based Earthquake Monitoring and Exposure Explorer for Nepal"
+message: "If you use Nepal Quake Watch in your seismology, disaster risk, or humanitarian research, please cite this software."
+type: software
+authors:
+  - family-names: "Ghimire"
+    given-names: "Prajwal"
+    orcid: "https://orcid.org/0000-0003-2884-956X"
+    affiliation: "The Francis Crick Institute; King's College London (KCL-BMEIS); King's College Hospital, London; NAAMII Nepal"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/prazg/Nepal_Quake_Watch"
+url: "https://prazg.github.io/Nepal_Quake_Watch/"
+keywords:
+  - nepal
+  - earthquakes
+  - seismology
+  - shakemap
+  - usgs
+  - population-exposure
+  - disaster-risk-management
+  - open-data
+abstract: >-
+  Nepal Quake Watch is a static, zero-server browser-based earthquake monitor
+  for Nepal combining USGS, EMSC, and NEMRC seismic catalogues, USGS ShakeMap
+  shaking intensity, 2021 census ward-level population exposure and building
+  vulnerability, health facilities, and NDRRMA impact records.
